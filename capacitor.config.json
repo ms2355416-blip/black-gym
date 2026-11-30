@@ -1,5 +1,6 @@
 {
   "appId": "com.example.gymlog",
   "appName": "جيم لوج",
-  "webDir": "www"
+  "webDir": "www",
+  "android": { "appendUserAgent": "GymLog/1.1 (github gymlog app)" }
 }
